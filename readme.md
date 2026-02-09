@@ -135,8 +135,11 @@ Sends a log entry to the OpenRouter API for classification. Returns:
 - `logcat`: "Safe" or "Alert"
 - `sev`: Severity level (safe, P1, P2, P3, P4)
 
+### `trigger(log)`
+Classifies a log entry and prints it with its category and severity level.
+
 ### `main()`
-Main execution function that reads logs and classifies each entry, printing results.
+Main execution function that reads logs and classifies each entry, printing results or trigger alerts.
 
 ## Requirements File
 
